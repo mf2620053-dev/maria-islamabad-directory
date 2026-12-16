@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mf2620053-dev.github.io/maria-islamabad-directory/sitemap.xml
